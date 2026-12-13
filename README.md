@@ -2,47 +2,47 @@
 # Coffee Shop Sales Dashboard
 
 ## Project Overview
-This project analyzes coffee shop sales data using **Microsoft Excel** to evaluate sales performance and customer trends[cite: 2]. The dashboard presents key findings through KPIs, Pivot Tables, Pivot Charts, and interactive slicers[cite: 2].
+This project analyzes coffee shop sales data using **Microsoft Excel** to evaluate sales performance and customer trends. The dashboard presents key findings through KPIs, Pivot Tables, Pivot Charts, and interactive slicers.
 
 ---
 
 ## Project Details
-- **Dataset Source:** Kaggle (Coffee Shop Sales Dataset)[cite: 2]
-- **Tool Used:** Microsoft Excel[cite: 2]
-- **Completion Date:** 23 July 2026[cite: 2]
-- **Status:** Completed ✅[cite: 2]
+- **Dataset Source:** Kaggle (Coffee Shop Sales Dataset)
+- **Tool Used:** Microsoft Excel
+- **Completion Date:** 23 July 2026
+- **Status:** Completed 
 
 ---
 
 ## Key Features & Techniques
-- Data Cleaning[cite: 2]
-- Excel Tables[cite: 2]
-- Pivot Tables & Pivot Charts[cite: 2]
-- KPI Cards[cite: 2]
-- Interactive Slicers[cite: 2]
-- Dashboard Design[cite: 2]
-- Business Insights & Recommendations[cite: 2]
+- Data Cleaning
+- Excel Tables
+- Pivot Tables & Pivot Charts
+- KPI Cards
+- Interactive Slicers
+- Dashboard Design
+- Business Insights & Recommendations
 
 ---
 
 ## Key Metrics Tracked
-- Total Quantity Sold[cite: 2]
-- Average Quantity per Order[cite: 2]
-- Best Seller Orders[cite: 2]
-- Top 10 Best-Selling Menu Items[cite: 2]
-- Sales by Day of Week[cite: 2]
-- Promotion Impact[cite: 2]
-- Monthly Sales Trend[cite: 2]
+- Total Quantity Sold
+- Average Quantity per Order
+- Best Seller Orders
+- Top 10 Best-Selling Menu Items
+- Sales by Day of Week
+- Promotion Impact
+- Monthly Sales Trend
 
 ---
 
 ## Skills Demonstrated
-- Microsoft Excel[cite: 2]
-- Data Cleaning[cite: 2]
-- Data Analysis[cite: 2]
-- Data Visualization[cite: 2]
-- Dashboard Creation[cite: 2]
-- Business Analytics[cite: 2]
+- Microsoft Excel
+- Data Cleaning
+- Data Analysis
+- Data Visualization
+- Dashboard Creation
+- Business Analytics
 
 ---
 
@@ -54,4 +54,4 @@ This project analyzes coffee shop sales data using **Microsoft Excel** to evalua
 ## Repository Files
 - `coffee_shop_analysis.xlsx` — Excel workbook containing data cleaning, pivot tables/charts, and interactive dashboard
 - `coffee_sales_dashboard.pdf` — Exported PDF version of the dashboard
-- `README.md` — Project documentation and overview[cite: 2]
+- `README.md` — Project documentation and overview

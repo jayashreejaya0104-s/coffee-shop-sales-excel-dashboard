@@ -1,5 +1,4 @@
 # coffee-shop-sales-excel-dashboard
-# Coffee Shop Sales Dashboard
 
 ## Project Overview
 This project analyzes coffee shop sales data using **Microsoft Excel** to evaluate sales performance and customer trends. The dashboard presents key findings through KPIs, Pivot Tables, Pivot Charts, and interactive slicers.
